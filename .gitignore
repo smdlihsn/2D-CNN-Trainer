@@ -1,0 +1,17 @@
+cifar10-cnn-test/
+dataset123RGBfull_squarecroppped/
+models/
+oldtest/
+raw-img/
+trainers/
+#Trained Model Weights
+*.h5
+*.pth
+*.pt
+*.onnx
+
+# Build & Logs
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
