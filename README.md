@@ -1,0 +1,1 @@
+2D Convolutional Neural Network trainer for Computer Vision. This repo includes a surgery file to configure the dataset, trainer Python file and the tester Python file. The repo also includes a requirements text file for configuring the virtual environment. 
